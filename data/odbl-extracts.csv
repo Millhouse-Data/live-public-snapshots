@@ -1,0 +1,5 @@
+slug,country,license,license_url,observatory_url,extract_notes
+colonnine,IT,ODbL 1.0,https://opendatacommons.org/licenses/odbl/1-0/,https://colonnineoggi.it/,Weekly ODbL CSV extract of OpenStreetMap + Open Charge Map EV charging stations hosted on colonnineoggi.it.
+trafic,FR,ODbL 1.0,https://opendatacommons.org/licenses/odbl/1-0/,https://millhousedata.com/trafic/,Daily ODbL CSV extract of SNCF SIRI-SX rail disruptions merged with GTFS trip headsigns hosted on /trafic/.
+carburants,FR,ODbL 1.0,https://opendatacommons.org/licenses/odbl/1-0/,https://millhousedata.com/carburants/,Station brand enrichment from OpenStreetMap (ODbL) combined with French government fuel price feeds on /carburants/.
+transports-urbains,FR,ODbL 1.0,https://opendatacommons.org/licenses/odbl/1-0/,https://millhousedata.com/transports-urbains/,French urban transit alerts derived from transport.data.gouv.fr GTFS-RT feeds under ODbL on /transports-urbains/.

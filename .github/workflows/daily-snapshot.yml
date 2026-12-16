@@ -1,0 +1,40 @@
+name: Daily Public Snapshots
+
+on:
+  schedule:
+    - cron: '37 6 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-snapshot
+  cancel-in-progress: false
+
+jobs:
+  update-snapshots:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch summary snapshot from Millhouse Data
+        run: python scripts/update_snapshots.py --data-dir data
+
+      - name: Commit and push updated CSV snapshots
+        run: |
+          git config user.name "Millhouse Data Bot"
+          git config user.email "contatti@millhousedata.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No snapshot changes to commit."
+            exit 0
+          fi
+          git commit -m "Update daily public snapshots ($(date -u +%Y-%m-%d))"
+          git push
