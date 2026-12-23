@@ -166,3 +166,31 @@ snapshot_date_utc,slug,country,hub,source_status,last_good_date,alert_count,late
 2026-12-22,us-strikes,US,flights-trains-strikes,operational,2026-12-21,1,"1 active strikes · 2,881 F-7 notices",https://millhousedata.com/us-strikes/
 2026-12-22,us-transit-alerts,US,flights-trains-strikes,operational,2026-12-22,295,295 live alerts across 5 US metros,https://millhousedata.com/us-transit-alerts/
 2026-12-22,wien-verkehr,AT,flights-trains-strikes,operational,2026-12-22,92,92 aktive Meldungen · 9 Aufzüge,https://millhousedata.com/wien-verkehr/
+2026-12-23,aurora,XX,space-sky,operational,2026-12-23,,Kp 2.33 · Scale G0 · NOAA SWPC,https://millhousedata.com/aurora/
+2026-12-23,australia-transit-alerts,AU,flights-trains-strikes,operational,2026-12-23,110,110 active alerts · QLD & Adelaide,https://millhousedata.com/australia-transit-alerts/
+2026-12-23,bolletta,IT,energy-fuel,operational,2026-12-22,,8.979 offerte attive · PUN & PSV,https://bollettaoggi.it/
+2026-12-23,canada-transit-alerts,CA,flights-trains-strikes,operational,2026-12-23,98,98 active alerts across 5 Canadian cities,https://millhousedata.com/canada-transit-alerts/
+2026-12-23,carburanti,IT,energy-fuel,operational,2026-12-21,,"Benzina 1,868 € · Gasolio 2,129 €/L",https://pienooggi.it/
+2026-12-23,carburants,FR,energy-fuel,operational,2026-12-22,,"SP95-E10 1,885 € · Gazole 1,925 €/L",https://millhousedata.com/carburants/
+2026-12-23,citta-italia,IT,housing-money,operational,2026-12-22,,107 province · 20 regioni · 45 sfide,https://millhousedata.com/citta-italia/
+2026-12-23,compare-uk-areas,GB,housing-money,operational,2026-12-22,,390 UK areas · 13 regions,https://millhousedata.com/compare-uk-areas/
+2026-12-23,doprava-praha,CZ,flights-trains-strikes,operational,2026-12-23,8,mimořádnosti: 8 · výluky: 79,https://millhousedata.com/doprava-praha/
+2026-12-23,earthquakes,XX,weather-earthquakes,operational,2026-12-23,16,16 quakes M4.5+ (24h) · Max M5.2,https://millhousedata.com/earthquakes/
+2026-12-23,greves-canada,CA,flights-trains-strikes,operational,2026-12-22,48,48 conflits en cours QC · 103 en 2026,https://millhousedata.com/greves-canada/
+2026-12-23,london-tube,GB,flights-trains-strikes,operational,2026-12-23,1,18/19 lines Good Service · 1 alerts,https://millhousedata.com/london-tube/
+2026-12-23,nyc-subway-alerts,US,flights-trains-strikes,operational,2026-12-23,108,108 active alerts · 43 elevator/esc. outages,https://millhousedata.com/nyc-subway-alerts/
+2026-12-23,ov-storingen,NL,flights-trains-strikes,operational,2026-12-23,408,408 meldingen · 0 uitgevallen treinen,https://millhousedata.com/ov-storingen/
+2026-12-23,richiami,IT,recalls-safety,operational,2026-12-22,638,638 allerte attive ultimi 30 gg,https://richiamioggi.it/
+2026-12-23,rocket-launches,XX,space-sky,operational,2026-12-23,,Next: Falcon 9 Block 5 · 23 Dec 20:02 UTC,https://millhousedata.com/rocket-launches/
+2026-12-23,scioperi,IT,flights-trains-strikes,operational,2026-12-23,0,0 scioperi prossimi 15 gg · MIT,https://calendarioscioperi.it/
+2026-12-23,transports-urbains,FR,flights-trains-strikes,operational,2026-12-23,304,304 alertes actives · 45 réseaux,https://millhousedata.com/transports-urbains/
+2026-12-23,trenes-espana,ES,flights-trains-strikes,operational,2026-12-23,67,67 avisos · 11 trenes suprimidos,https://millhousedata.com/trenes-espana/
+2026-12-23,uk-grid,GB,energy-fuel,operational,2026-12-23,,76 gCO₂/kWh (low) · Wind 63%,https://millhousedata.com/uk-grid/
+2026-12-23,uk-mot-pass-rates,GB,recalls-safety,operational,2026-12-23,,"36,431 models · 3600 makes · 32,761,389 MOT tests",https://millhousedata.com/uk-mot-pass-rates/
+2026-12-23,us-airports,US,flights-trains-strikes,operational,2026-12-23,10,"10 active FAA events (DAL, FLL, LAS)",https://millhousedata.com/us-airports/
+2026-12-23,us-cost-of-living,US,housing-money,operational,2026-12-22,,393 metros · 50 corridors · 2026 taxes,https://millhousedata.com/us-cost-of-living/
+2026-12-23,us-salaries,US,schools-colleges,operational,2026-12-23,,830 jobs · 51 states · 393 metros,https://millhousedata.com/us-salaries/
+2026-12-23,us-strikes,US,flights-trains-strikes,operational,2026-12-22,1,"1 active strikes · 2,881 F-7 notices",https://millhousedata.com/us-strikes/
+2026-12-23,us-transit-alerts,US,flights-trains-strikes,operational,2026-12-23,295,295 live alerts across 5 US metros,https://millhousedata.com/us-transit-alerts/
+2026-12-23,villes-france,FR,housing-money,operational,2026-12-22,,482 villes · 101 dép. · 9 sources,https://millhousedata.com/villes-france/
+2026-12-23,wien-verkehr,AT,flights-trains-strikes,operational,2026-12-23,67,67 aktive Meldungen · 6 Aufzüge,https://millhousedata.com/wien-verkehr/
