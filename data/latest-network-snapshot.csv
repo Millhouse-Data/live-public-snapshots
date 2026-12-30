@@ -1,163 +1,163 @@
 snapshot_date_utc,slug,name,country,hub,update_frequency,source_status,last_good_date,alert_count,latest_reading,pages,url
-2026-12-29,vornamen-oesterreich,Vornamen in Österreich: Statistik Austria Rangliste,AT,space-sky,daily,operational,2026-12-29,,,636,https://millhousedata.com/vornamen-oesterreich/
-2026-12-29,wien-verkehr,Öffi-Störungen & Baustellen Wien,AT,flights-trains-strikes,hourly,operational,2026-12-29,72,72 aktive Meldungen · 6 Aufzüge,100,https://millhousedata.com/wien-verkehr/
-2026-12-29,australia-baby-names,"Australia Baby Names: Official State Rankings (NSW, QLD & SA)",AU,space-sky,daily,operational,2026-12-29,,,475,https://millhousedata.com/australia-baby-names/
-2026-12-29,australia-energy-plans,Australia Energy Plans & Tariffs,AU,energy-fuel,daily,operational,2026-12-29,,,96,https://millhousedata.com/australia-energy-plans/
-2026-12-29,australia-strikes,Australia Strikes & Industrial Disputes,AU,flights-trains-strikes,daily,operational,2026-12-24,,,26,https://millhousedata.com/australia-strikes/
-2026-12-29,australia-transit-alerts,Australia Transit & Rail Alerts,AU,flights-trains-strikes,hourly,operational,2026-12-29,122,122 active alerts · QLD & Adelaide,109,https://millhousedata.com/australia-transit-alerts/
-2026-12-29,bushfires,Australia Bushfires Tracker,AU,weather-earthquakes,hourly,operational,2026-12-29,,,219,https://millhousedata.com/bushfires/
-2026-12-29,prenoms-belgique,Prénoms en Belgique : classement officiel Statbel (1995–2025),BE,space-sky,daily,operational,2026-12-29,,,1011,https://millhousedata.com/prenoms-belgique/
-2026-12-29,canada-baby-names,Canada Baby Names: Official Rankings & History (StatCan),CA,space-sky,daily,operational,2026-12-29,,,1421,https://millhousedata.com/canada-baby-names/
-2026-12-29,canada-car-recalls,Canada Car & Vehicle Recalls,CA,recalls-safety,hourly,operational,2026-12-29,,,559,https://millhousedata.com/canada-car-recalls/
-2026-12-29,canada-energy-bills,Canada Energy Bills by Province,CA,energy-fuel,daily,operational,2026-12-29,,,24,https://millhousedata.com/canada-energy-bills/
-2026-12-29,canada-recalls,Canada Food & Product Recalls,CA,recalls-safety,daily,operational,2026-12-29,,,197,https://millhousedata.com/canada-recalls/
-2026-12-29,canada-transit-alerts,Canada Transit & Subway Alerts,CA,flights-trains-strikes,hourly,operational,2026-12-29,107,107 active alerts across 5 Canadian cities,114,https://millhousedata.com/canada-transit-alerts/
-2026-12-29,canada-weather-alerts,Canada Weather Alerts & Air Quality,CA,weather-earthquakes,hourly,operational,2026-12-29,,,156,https://millhousedata.com/canada-weather-alerts/
-2026-12-29,greves-canada,Grèves & arrêts de travail au Canada,CA,flights-trains-strikes,daily,operational,2026-12-29,48,48 conflits en cours QC · 103 en 2026,59,https://millhousedata.com/greves-canada/
-2026-12-29,ontario-schools,Ontario Schools & EQAO,CA,schools-colleges,daily,operational,2026-12-29,,,4317,https://millhousedata.com/ontario-schools/
-2026-12-29,swiss-avalanches,Swiss Avalanches & Natural Hazards,CH,weather-earthquakes,hourly,operational,2026-12-29,,,18,https://millhousedata.com/swiss-avalanches/
-2026-12-29,vornamen-schweiz,Vornamen in der Schweiz: Rangliste & Kantone (BFS),CH,space-sky,daily,operational,2026-12-29,,,873,https://millhousedata.com/vornamen-schweiz/
-2026-12-29,doprava-praha,Výluky a mimořádnosti MHD Praha,CZ,flights-trains-strikes,hourly,operational,2026-12-29,5,mimořádnosti: 5 · výluky: 82,359,https://millhousedata.com/doprava-praha/
-2026-12-29,abfindungsrechner,Abfindungsrechner: Abfindung brutto und netto berechnen,DE,housing-money,daily,operational,2026-12-29,,,11,https://millhousedata.com/abfindungsrechner/
-2026-12-29,abo-finder,Abo-Finder: Abos und Preiserhöhungen im Kontoauszug finden,DE,housing-money,daily,operational,2026-12-29,,,8,https://millhousedata.com/abo-finder/
-2026-12-29,etiketten-decoder,"EU-Etiketten-Decoder: E-Nummern, INCI & Identitätskennzeichen",DE,recalls-safety,daily,operational,2026-12-29,,,9,https://millhousedata.com/etiketten-decoder/
-2026-12-29,hochwasser,Pegelstände & Hochwasser in Deutschland,DE,weather-earthquakes,hourly,operational,2026-12-29,,,128,https://millhousedata.com/hochwasser/
-2026-12-29,immobilien-rechner,Immobilien-Rechner Deutschland: Kaufnebenkosten & Mietpreisbremse,DE,housing-money,daily,operational,2026-12-29,,,9,https://millhousedata.com/immobilien-rechner/
-2026-12-29,ladesaeulen,Ladesäulen & Ladestationen in Deutschland,DE,energy-fuel,daily,operational,2026-12-29,,,2350,https://millhousedata.com/ladesaeulen/
-2026-12-29,luftqualitaet,Luftqualität in Deutschland aktuell (UBA-Messwerte),DE,weather-earthquakes,hourly,operational,2026-12-29,,,515,https://millhousedata.com/luftqualitaet/
-2026-12-29,strompreis-heute,Strompreis heute,DE,energy-fuel,hourly,operational,2026-12-29,,,14,https://millhousedata.com/strompreis-heute/
-2026-12-29,wetterwarnungen,Amtliche Wetterwarnungen Deutschland (DWD),DE,weather-earthquakes,hourly,operational,2026-12-29,,,28,https://millhousedata.com/wetterwarnungen/
-2026-12-29,xrechnung-viewer,"XRechnung & ZUGFeRD Viewer (100 % im Browser, ohne Upload)",DE,housing-money,daily,operational,2026-12-29,,,8,https://millhousedata.com/xrechnung-viewer/
-2026-12-29,avisos-meteo,Avisos AEMET hoy: alertas meteorológicas por provincia,ES,weather-earthquakes,hourly,operational,2026-12-29,,,95,https://millhousedata.com/avisos-meteo/
-2026-12-29,embalses,Embalses de España: reserva hídrica semanal,ES,weather-earthquakes,weekly,operational,2026-12-22,,,345,https://millhousedata.com/embalses/
-2026-12-29,nombres-espana,Nombres de recién nacidos en España: Ranking INE,ES,space-sky,daily,operational,2026-12-29,,,228,https://millhousedata.com/nombres-espana/
-2026-12-29,precio-aceite,Precio del aceite de oliva en origen,ES,housing-money,weekly,operational,2026-12-14,,,23,https://millhousedata.com/precio-aceite/
-2026-12-29,trafico-espana,Tráfico en España: incidencias y carreteras cortadas,ES,flights-trains-strikes,hourly,operational,2026-12-29,,,247,https://millhousedata.com/trafico-espana/
-2026-12-29,trenes-espana,Trenes en España: incidencias y huelgas,ES,flights-trains-strikes,hourly,operational,2026-12-29,65,65 avisos · 30 trenes suprimidos,79,https://millhousedata.com/trenes-espana/
-2026-12-29,finland-baby-names,Finland First Names: Official DVV Population Registry,FI,space-sky,daily,operational,2026-12-29,,,1079,https://millhousedata.com/finland-baby-names/
-2026-12-29,finland-trains,Finland Trains & Roads,FI,flights-trains-strikes,hourly,operational,2026-12-29,,,35,https://millhousedata.com/finland-trains/
-2026-12-29,helsinki-transit,Helsinki Transit Alerts (HSL),FI,flights-trains-strikes,hourly,operational,2026-12-29,,,227,https://millhousedata.com/helsinki-transit/
-2026-12-29,alertes-cyber,Alertes et avis de cybersécurité (CERT-FR),FR,recalls-safety,hourly,operational,2026-12-29,,,118,https://millhousedata.com/alertes-cyber/
-2026-12-29,bornes,Bornes de recharge en France,FR,energy-fuel,hourly,operational,2026-12-29,,,345,https://millhousedata.com/bornes/
-2026-12-29,calculateurs-travail,"Calculateurs travail France : rupture, préavis et grille indiciaire",FR,housing-money,daily,operational,2026-12-29,,,8,https://millhousedata.com/calculateurs-travail/
-2026-12-29,carburants,Prix des carburants en France,FR,energy-fuel,hourly,operational,2026-12-27,,"SP95-E10 1,899 € · Gazole 1,940 €/L",15565,https://millhousedata.com/carburants/
-2026-12-29,chasse-abonnements,Chasse aux abonnements : prélèvements et hausses de prix,FR,housing-money,daily,operational,2026-12-29,,,8,https://millhousedata.com/chasse-abonnements/
-2026-12-29,controle-technique,Prix du contrôle technique en France,FR,recalls-safety,daily,operational,2026-12-29,,,1368,https://millhousedata.com/controle-technique/
-2026-12-29,decodeur-etiquettes,"Décodeur étiquettes UE : additifs E, INCI et estampille CE",FR,recalls-safety,daily,operational,2026-12-29,,,9,https://millhousedata.com/decodeur-etiquettes/
-2026-12-29,eau,Qualité de l'eau du robinet en France,FR,weather-earthquakes,daily,operational,2026-12-29,,,1914,https://millhousedata.com/eau/
-2026-12-29,factur-x-viewer,Lecteur Factur-X & Validateur SEPA (100 % dans le navigateur),FR,housing-money,daily,operational,2026-12-29,,,8,https://millhousedata.com/factur-x-viewer/
-2026-12-29,fibre-mobile,"Fibre, 4G/5G et pannes réseau mobile en France",FR,housing-money,daily,operational,2026-12-29,,,2370,https://millhousedata.com/fibre-mobile/
-2026-12-29,hygiene-alimentaire,Hygiène Alimentaire France,FR,recalls-safety,daily,operational,2026-12-28,,,364,https://millhousedata.com/hygiene-alimentaire/
-2026-12-29,loyers,Loyers moyens en France par commune,FR,housing-money,daily,operational,2026-12-29,,,5094,https://millhousedata.com/loyers/
-2026-12-29,lycees-colleges,Lycées et collèges en France,FR,schools-colleges,daily,operational,2026-12-28,,,10762,https://millhousedata.com/lycees-colleges/
-2026-12-29,prenoms,Prénoms en France : classement et popularité depuis 1900,FR,space-sky,daily,operational,2026-12-28,,,2335,https://millhousedata.com/prenoms/
-2026-12-29,rappels,Rappels de produits (RappelConso),FR,recalls-safety,hourly,operational,2026-12-29,,,3313,https://millhousedata.com/rappels/
-2026-12-29,risques-naturels,Risques naturels par commune en France,FR,weather-earthquakes,daily,operational,2026-12-29,,,2362,https://millhousedata.com/risques-naturels/
-2026-12-29,tarifs-energie,Tarifs électricité et gaz en France,FR,energy-fuel,hourly,operational,2027-01-01,,,16,https://millhousedata.com/tarifs-energie/
-2026-12-29,trafic,Info trafic & perturbations SNCF,FR,flights-trains-strikes,hourly,operational,2026-12-29,,,1160,https://millhousedata.com/trafic/
-2026-12-29,trafic-routes,Info trafic routier : routes nationales et autoroutes en direct,FR,flights-trains-strikes,hourly,operational,2026-12-29,,,104,https://millhousedata.com/trafic-routes/
-2026-12-29,transports-urbains,Perturbations & grèves transports urbains,FR,flights-trains-strikes,hourly,operational,2026-12-29,298,298 alertes actives · 45 réseaux,134,https://millhousedata.com/transports-urbains/
-2026-12-29,vigilance,Vigilance Météo-France & qualité de l'air,FR,weather-earthquakes,hourly,operational,2026-12-29,,,104,https://millhousedata.com/vigilance/
-2026-12-29,villes-france,"Comparateur villes France : loyers, fibre, eau, risques et coût de la vie",FR,housing-money,daily,operational,2026-12-29,,482 villes · 101 dép. · 9 sources,377,https://millhousedata.com/villes-france/
-2026-12-29,compare-uk-areas,"Compare UK Areas: House Prices, Mortgages, GCSE Schools & Hygiene",GB,housing-money,daily,operational,2026-12-29,,390 UK areas · 13 regions,452,https://millhousedata.com/compare-uk-areas/
-2026-12-29,food-alerts,UK Food Recalls & Alerts,GB,recalls-safety,daily,operational,2026-12-29,,,290,https://millhousedata.com/food-alerts/
-2026-12-29,food-hygiene,UK Food Hygiene Ratings,GB,recalls-safety,daily,operational,2026-12-29,,,385,https://millhousedata.com/food-hygiene/
-2026-12-29,london-tube,London Tube Status,GB,flights-trains-strikes,hourly,operational,2026-12-29,5,14/19 lines Good Service · 5 alerts,299,https://millhousedata.com/london-tube/
-2026-12-29,uk-baby-names,UK Baby Names: Official Rankings for England & Wales,GB,space-sky,daily,operational,2026-12-29,,,1701,https://millhousedata.com/uk-baby-names/
-2026-12-29,uk-crime,UK Crime Statistics by Police Force & Neighbourhood,GB,housing-money,hourly,operational,2026-10-01,,,4164,https://millhousedata.com/uk-crime/
-2026-12-29,uk-energy-bills,UK Energy Bills & Price Cap,GB,energy-fuel,hourly,operational,2026-12-29,,,25,https://millhousedata.com/uk-energy-bills/
-2026-12-29,uk-floods,England Flood Warnings & River Levels,GB,weather-earthquakes,hourly,operational,2026-12-29,,,101,https://millhousedata.com/uk-floods/
-2026-12-29,uk-grid,Great Britain Electricity Grid & Carbon Intensity,GB,energy-fuel,hourly,operational,2026-12-29,,41 gCO₂/kWh (low) · Wind 71%,27,https://millhousedata.com/uk-grid/
-2026-12-29,uk-house-prices,UK House Prices by Area: Average Price & Trends,GB,housing-money,daily,operational,2026-12-29,,,410,https://millhousedata.com/uk-house-prices/
-2026-12-29,uk-mot-pass-rates,UK MOT Pass Rates & Car Reliability,GB,recalls-safety,daily,operational,2026-12-29,,"36,431 models · 3600 makes · 32,761,389 MOT tests",1669,https://millhousedata.com/uk-mot-pass-rates/
-2026-12-29,uk-power-cuts,UK Power Cuts: Live SSEN Outages Today,GB,energy-fuel,hourly,operational,2026-12-29,,,107,https://millhousedata.com/uk-power-cuts/
-2026-12-29,uk-product-recalls,UK Product Safety Alerts & Recalls,GB,recalls-safety,daily,operational,2026-12-29,,,315,https://millhousedata.com/uk-product-recalls/
-2026-12-29,uk-schools,England Schools: Ofsted & Exam Results,GB,schools-colleges,daily,operational,2026-12-29,,,5263,https://millhousedata.com/uk-schools/
-2026-12-29,uk-sewage,England Sewage Spills,GB,weather-earthquakes,hourly,operational,2026-12-29,,,210,https://millhousedata.com/uk-sewage/
-2026-12-29,uk-strikes,UK Strike Statistics & Labour Disputes Tracker (ONS),GB,flights-trains-strikes,daily,operational,2026-12-29,,,36,https://millhousedata.com/uk-strikes/
-2026-12-29,hong-kong-transit-alerts,Hong Kong Transit Alerts & MTR Live Status,HK,flights-trains-strikes,hourly,operational,2026-12-29,,,30,https://millhousedata.com/hong-kong-transit-alerts/
-2026-12-29,hong-kong-typhoon,Hong Kong Typhoon Signal & Rainstorm Warning,HK,weather-earthquakes,hourly,operational,2026-12-29,,,11,https://millhousedata.com/hong-kong-typhoon/
-2026-12-29,ireland-baby-names,Ireland Baby Names: Official CSO Rankings & History,IE,space-sky,daily,operational,2026-12-29,,,873,https://millhousedata.com/ireland-baby-names/
-2026-12-29,ireland-weather-warnings,Ireland Weather Warnings,IE,weather-earthquakes,hourly,operational,2026-12-29,,,40,https://millhousedata.com/ireland-weather-warnings/
-2026-12-29,bolletta,Offerte luce e gas oggi,IT,energy-fuel,hourly,operational,2026-12-29,,9.193 offerte attive · PUN & PSV,588,https://bollettaoggi.it/
-2026-12-29,calcolo-lavoro,"Calcolo lavoro Italia: TFR, preavviso e tabelle CCNL",IT,housing-money,daily,operational,2026-12-29,,,8,https://millhousedata.com/calcolo-lavoro/
-2026-12-29,carburanti,Prezzi carburanti Italia,IT,energy-fuel,hourly,operational,2026-12-27,,"Benzina 1,866 € · Gasolio 2,123 €/L",5598,https://pienooggi.it/
-2026-12-29,citta-italia,"Confronta città e province italiane: costi auto, energia, scuole e aria",IT,housing-money,daily,operational,2026-12-29,,107 province · 20 regioni · 45 sfide,188,https://millhousedata.com/citta-italia/
-2026-12-29,colonnine,Colonnine di ricarica in Italia,IT,energy-fuel,hourly,operational,2026-12-29,,,1584,https://colonnineoggi.it/
-2026-12-29,decodifica-etichette,"Decodifica etichette UE: additivi E, INCI cosmetici e bollo CE",IT,recalls-safety,daily,operational,2026-12-29,,,9,https://millhousedata.com/decodifica-etichette/
-2026-12-29,dolomiten-ski,Dolomiten & Südtirol Skigebiete,IT,weather-earthquakes,daily,operational,2026-12-29,,,45,https://millhousedata.com/dolomiten-ski/
-2026-12-29,dolomites-ski,Dolomites & South Tyrol Ski Status,IT,weather-earthquakes,daily,operational,2026-12-29,,,45,https://millhousedata.com/dolomites-ski/
-2026-12-29,elezioni,Elezioni e referendum in Italia,IT,space-sky,daily,operational,2026-12-29,,,3911,https://millhousedata.com/elezioni/
-2026-12-29,eventi,"Eventi, mostre e concerti",IT,space-sky,daily,operational,2026-12-29,,,170,https://millhousedata.com/eventi/
-2026-12-29,fatturapa-viewer,Visualizzatore FatturaPA (.xml / .p7m) e SEPA — 100% nel browser,IT,housing-money,daily,operational,2026-12-29,,,8,https://millhousedata.com/fatturapa-viewer/
-2026-12-29,greve-italie,Grève en Italie,IT,flights-trains-strikes,hourly,operational,2026-12-29,,,86,https://millhousedata.com/greve-italie/
-2026-12-29,huelga-italia,Huelga en Italia,IT,flights-trains-strikes,hourly,operational,2026-12-29,,,86,https://millhousedata.com/huelga-italia/
-2026-12-29,italy-strikes,Italy Transport Strikes,IT,flights-trains-strikes,hourly,operational,2026-12-29,,,99,https://millhousedata.com/italy-strikes/
-2026-12-29,mercati,Mercati settimanali in Lombardia,IT,space-sky,daily,operational,2026-12-29,,,1028,https://millhousedata.com/mercati/
-2026-12-29,piste-sci,Piste da sci e neve Dolomiti e Alto Adige,IT,weather-earthquakes,daily,operational,2026-12-29,,,45,https://millhousedata.com/piste-sci/
-2026-12-29,respiro,"Qualità dell'aria, allerta meteo e terremoti oggi",IT,weather-earthquakes,hourly,operational,2026-12-28,,,1116,https://respirooggi.it/
-2026-12-29,richiami,Richiami alimentari e prodotti ritirati oggi,IT,recalls-safety,hourly,operational,2026-12-29,565,565 allerte attive ultimi 30 gg,1209,https://richiamioggi.it/
-2026-12-29,sagre-fiere,Sagre e fiere in Italia,IT,space-sky,daily,operational,2026-12-29,,,178,https://millhousedata.com/sagre-fiere/
-2026-12-29,scioperi,Calendario scioperi trasporti,IT,flights-trains-strikes,hourly,operational,2026-12-29,11,11 scioperi prossimi 15 gg · MIT,258,https://calendarioscioperi.it/
-2026-12-29,scuole,"Scuole in Italia: anagrafica, indirizzi e tempo pieno",IT,schools-colleges,daily,operational,2026-12-29,,,1555,https://millhousedata.com/scuole/
-2026-12-29,streik-italien,Streik in Italien,IT,flights-trains-strikes,hourly,operational,2026-12-29,,,86,https://millhousedata.com/streik-italien/
-2026-12-29,tassi-mutui,"Tassi BCE, €STR e tassi dei mutui in Italia",IT,housing-money,daily,operational,2026-12-29,,,45,https://millhousedata.com/tassi-mutui/
-2026-12-29,japan-quakes,"Japan Earthquakes, Tsunami, Typhoons & Volcanoes (JMA)",JP,weather-earthquakes,hourly,operational,2026-12-29,,,56,https://millhousedata.com/japan-quakes/
-2026-12-29,gasolina-mexico,Precio de la gasolina en México hoy,MX,energy-fuel,daily,operational,2026-12-28,,,569,https://millhousedata.com/gasolina-mexico/
-2026-12-29,energiekosten-nederland,Energiekosten Nederland,NL,energy-fuel,daily,operational,2026-12-29,,,17,https://millhousedata.com/energiekosten-nederland/
-2026-12-29,ov-storingen,OV-storingen & treinen in Nederland,NL,flights-trains-strikes,hourly,operational,2026-12-29,552,552 meldingen · 0 uitgevallen treinen,95,https://millhousedata.com/ov-storingen/
-2026-12-29,navn-norge,Navn i Norge: Offisiell navnestatistikk (SSB 1880–2025),NO,space-sky,daily,operational,2026-12-29,,,822,https://millhousedata.com/navn-norge/
-2026-12-29,norway-weather-alerts,Norway Weather & Marine Alerts,NO,weather-earthquakes,hourly,operational,2026-12-29,,,143,https://millhousedata.com/norway-weather-alerts/
-2026-12-29,strompris-norge,Strømpris Norge,NO,energy-fuel,daily,operational,2026-12-29,,,25,https://millhousedata.com/strompris-norge/
-2026-12-29,trafikk,Trafikkmeldinger og avvik i Norge,NO,flights-trains-strikes,hourly,operational,2026-12-29,,,116,https://millhousedata.com/trafikk/
-2026-12-29,nz-volcanoes-quakes,NZ Earthquakes & Volcanoes (GeoNet),NZ,weather-earthquakes,hourly,operational,2026-12-29,,,29,https://millhousedata.com/nz-volcanoes-quakes/
-2026-12-29,imiona-polska,Imiona nadawane dzieciom w Polsce (Rejestr PESEL),PL,space-sky,daily,operational,2026-12-29,,,341,https://millhousedata.com/imiona-polska/
-2026-12-29,komunikacja-polska,Komunikacja miejska w Polsce: utrudnienia i opóźnienia,PL,flights-trains-strikes,hourly,operational,2026-12-29,,,39,https://millhousedata.com/komunikacja-polska/
-2026-12-29,polska-powietrze,Jakość powietrza w Polsce i ostrzeżenia IMGW,PL,weather-earthquakes,hourly,operational,2026-12-29,,,319,https://millhousedata.com/polska-powietrze/
-2026-12-29,transportes-lisboa,Alertas de Transportes — Área Metropolitana de Lisboa,PT,flights-trains-strikes,hourly,operational,2026-12-29,,,33,https://millhousedata.com/transportes-lisboa/
-2026-12-29,elpris-sverige,Elpris Sverige,SE,energy-fuel,daily,operational,2026-12-29,,,19,https://millhousedata.com/elpris-sverige/
-2026-12-29,namn-sverige,Namn på nyfödda i Sverige: Skatteverkets statistik,SE,space-sky,daily,operational,2026-12-29,,,317,https://millhousedata.com/namn-sverige/
-2026-12-29,stockholm-trafik,Trafikstörningar Stockholm (SL),SE,flights-trains-strikes,hourly,operational,2026-12-29,,,50,https://millhousedata.com/stockholm-trafik/
-2026-12-29,singapore-haze-dengue,"Singapore Haze & Dengue Today: PSI, PM2.5 and Dengue Clusters",SG,weather-earthquakes,hourly,operational,2026-12-29,,,13,https://millhousedata.com/singapore-haze-dengue/
-2026-12-29,slovenia-baby-names,Slovenia Baby Names: Official SURS Rankings (1992–2025),SI,space-sky,daily,operational,2026-12-29,,,394,https://millhousedata.com/slovenia-baby-names/
-2026-12-29,border-wait-times,US Border Wait Times,US,flights-trains-strikes,hourly,operational,2026-12-29,,,63,https://millhousedata.com/border-wait-times/
-2026-12-29,california-roads,California Roads & Passes,US,flights-trains-strikes,hourly,operational,2026-12-29,,,42,https://millhousedata.com/california-roads/
-2026-12-29,nyc-subway-alerts,NYC Subway & Transit Service Alerts,US,flights-trains-strikes,hourly,operational,2026-12-29,107,107 active alerts · 27 elevator/esc. outages,65,https://millhousedata.com/nyc-subway-alerts/
-2026-12-29,recalls,US Car & Vehicle Recalls,US,recalls-safety,hourly,operational,2026-12-28,,,6750,https://millhousedata.com/recalls/
-2026-12-29,seattle-transit-alerts,Seattle & King County Transit Alerts,US,flights-trains-strikes,hourly,operational,2026-12-29,,,81,https://millhousedata.com/seattle-transit-alerts/
-2026-12-29,us-airports,US Airport & Flight Delays Today,US,flights-trains-strikes,hourly,operational,2026-12-29,6,6 active events · 40 hubs,50,https://millhousedata.com/us-airports/
-2026-12-29,us-bank-complaints,US Bank & Credit Card Complaints by Company (CFPB Data),US,housing-money,daily,operational,2026-12-28,,,555,https://millhousedata.com/us-bank-complaints/
-2026-12-29,us-banks,US Banks & FDIC Failed Bank List,US,housing-money,daily,operational,2026-12-29,,,3033,https://millhousedata.com/us-banks/
-2026-12-29,us-colleges,US Colleges & Universities,US,schools-colleges,daily,operational,2026-12-29,,,2468,https://millhousedata.com/us-colleges/
-2026-12-29,us-cost-of-living,US Cost of Living & Salary Purchasing Power,US,housing-money,daily,operational,2026-12-29,,393 metros · 50 corridors · 2026 taxes,510,https://millhousedata.com/us-cost-of-living/
-2026-12-29,us-drought,US Drought Monitor & Reservoir Levels,US,weather-earthquakes,daily,operational,2026-12-29,,,180,https://millhousedata.com/us-drought/
-2026-12-29,us-energy-bills,US Electric & Gas Bills by State & Utility,US,energy-fuel,daily,operational,2026-12-29,,,1129,https://millhousedata.com/us-energy-bills/
-2026-12-29,us-food-recalls,U.S. Food Recalls Today,US,recalls-safety,daily,operational,2026-12-29,,,156,https://millhousedata.com/us-food-recalls/
-2026-12-29,us-house-prices,US House Prices by State & Metro Area,US,housing-money,daily,operational,2026-12-29,,,470,https://millhousedata.com/us-house-prices/
-2026-12-29,us-metro-transit-alerts,US Metro & Bus Transit Alerts,US,flights-trains-strikes,hourly,operational,2026-12-29,,,49,https://millhousedata.com/us-metro-transit-alerts/
-2026-12-29,us-product-recalls,U.S. Product Recalls (CPSC),US,recalls-safety,daily,operational,2026-12-29,,,213,https://millhousedata.com/us-product-recalls/
-2026-12-29,us-rent-prices,"US Fair Market Rents by State, County & ZIP Code (HUD)",US,housing-money,daily,operational,2026-12-29,,,2687,https://millhousedata.com/us-rent-prices/
-2026-12-29,us-restaurant-inspections,"Restaurant Health Inspections: NYC, Chicago & Seattle",US,recalls-safety,daily,operational,2026-12-29,,,371,https://millhousedata.com/us-restaurant-inspections/
-2026-12-29,us-rivers,US River Levels & Flood Stages,US,weather-earthquakes,hourly,operational,2026-12-29,,,126,https://millhousedata.com/us-rivers/
-2026-12-29,us-salaries,"US Salaries & Wages by Job, State & City",US,schools-colleges,daily,operational,2026-12-29,,830 jobs · 51 states · 393 metros,1309,https://millhousedata.com/us-salaries/
-2026-12-29,us-snowpack,US Snowpack & New Snow: SNOTEL Snow Depth Today,US,weather-earthquakes,daily,delayed,2026-12-21,,,1060,https://millhousedata.com/us-snowpack/
-2026-12-29,us-strikes,US Strikes & Union Contract Expirations,US,flights-trains-strikes,daily,operational,2026-12-29,1,"1 active strikes · 2,881 F-7 notices",98,https://millhousedata.com/us-strikes/
-2026-12-29,us-tides,"US Tide Times, Water Temperatures & Buoys",US,weather-earthquakes,hourly,operational,2026-12-29,,,492,https://millhousedata.com/us-tides/
-2026-12-29,us-transit-alerts,US Metro & Rail Transit Alerts,US,flights-trains-strikes,hourly,operational,2026-12-29,291,291 live alerts across 5 US metros,87,https://millhousedata.com/us-transit-alerts/
-2026-12-29,us-uv-index,US UV Index Forecast Today,US,weather-earthquakes,daily,operational,2026-12-29,,,285,https://millhousedata.com/us-uv-index/
-2026-12-29,us-weather-alerts,US Weather Alerts Today,US,weather-earthquakes,hourly,operational,2026-12-29,,,64,https://millhousedata.com/us-weather-alerts/
-2026-12-29,us-wildfires,US Wildfires Tracker,US,weather-earthquakes,hourly,operational,2026-12-29,,,110,https://millhousedata.com/us-wildfires/
-2026-12-29,volcanoes,US Volcanoes Alert Tracker,US,weather-earthquakes,hourly,operational,2026-12-29,,,80,https://millhousedata.com/volcanoes/
-2026-12-29,washington-travel,"Washington Mountain Passes, Road Alerts & Ferries",US,flights-trains-strikes,hourly,operational,2026-12-29,,,65,https://millhousedata.com/washington-travel/
-2026-12-29,asteroids,Asteroids & Fireballs,XX,space-sky,daily,operational,2026-12-29,,,47,https://millhousedata.com/asteroids/
-2026-12-29,aurora,Aurora & Northern Lights Forecast,XX,space-sky,hourly,operational,2026-12-29,,Kp 1.67 · Scale G0 · NOAA SWPC,25,https://millhousedata.com/aurora/
-2026-12-29,cruise-sanitation,Cruise Ship Sanitation Scores & Outbreaks,XX,recalls-safety,daily,operational,2026-12-29,,,30,https://millhousedata.com/cruise-sanitation/
-2026-12-29,cyber-alerts,Actively Exploited Vulnerabilities (CISA KEV),XX,recalls-safety,daily,operational,2026-12-29,,,173,https://millhousedata.com/cyber-alerts/
-2026-12-29,earthquakes,Earthquakes Worldwide,XX,weather-earthquakes,hourly,operational,2026-12-29,16,16 quakes M4.5+ (24h) · Max M5.6,490,https://millhousedata.com/earthquakes/
-2026-12-29,eu-label-decoder,"EU Label Decoder: E-Numbers, INCI & Oval CE Mark",XX,recalls-safety,daily,operational,2026-12-29,,,9,https://millhousedata.com/eu-label-decoder/
-2026-12-29,file-tools,Local Browser File Tools: GPX/FIT Inspector & EXIF Metadata Cleaner,XX,recalls-safety,daily,operational,2026-12-29,,,8,https://millhousedata.com/file-tools/
-2026-12-29,hurricanes-tsunamis,Hurricane & Tsunami Tracker,XX,weather-earthquakes,hourly,operational,2026-12-29,,,11,https://millhousedata.com/hurricanes-tsunamis/
-2026-12-29,rocket-launches,Rocket Launches Today & Schedule,XX,space-sky,hourly,operational,2026-12-29,,Next: Falcon 9 Block 5 · 30 Dec 01:20 UTC,84,https://millhousedata.com/rocket-launches/
-2026-12-29,sky-calendar,Sky Calendar,XX,space-sky,daily,operational,2026-12-29,,,46,https://millhousedata.com/sky-calendar/
-2026-12-29,subscription-finder,Subscription Finder: Recurring Charges and Price Rises,XX,housing-money,daily,operational,2026-12-29,,,8,https://millhousedata.com/subscription-finder/
-2026-12-29,travel-advisories,Global Travel Advisories,XX,flights-trains-strikes,daily,operational,2026-12-29,,,254,https://millhousedata.com/travel-advisories/
+2026-12-30,vornamen-oesterreich,Vornamen in Österreich: Statistik Austria Rangliste,AT,space-sky,daily,operational,2026-12-30,,,636,https://millhousedata.com/vornamen-oesterreich/
+2026-12-30,wien-verkehr,Öffi-Störungen & Baustellen Wien,AT,flights-trains-strikes,hourly,operational,2026-12-30,95,95 aktive Meldungen · 7 Aufzüge,100,https://millhousedata.com/wien-verkehr/
+2026-12-30,australia-baby-names,"Australia Baby Names: Official State Rankings (NSW, QLD & SA)",AU,space-sky,daily,operational,2026-12-30,,,475,https://millhousedata.com/australia-baby-names/
+2026-12-30,australia-energy-plans,Australia Energy Plans & Tariffs,AU,energy-fuel,daily,operational,2026-12-30,,,96,https://millhousedata.com/australia-energy-plans/
+2026-12-30,australia-strikes,Australia Strikes & Industrial Disputes,AU,flights-trains-strikes,daily,operational,2026-12-24,,,26,https://millhousedata.com/australia-strikes/
+2026-12-30,australia-transit-alerts,Australia Transit & Rail Alerts,AU,flights-trains-strikes,hourly,operational,2026-12-30,113,113 active alerts · QLD & Adelaide,109,https://millhousedata.com/australia-transit-alerts/
+2026-12-30,bushfires,Australia Bushfires Tracker,AU,weather-earthquakes,hourly,operational,2026-12-30,,,349,https://millhousedata.com/bushfires/
+2026-12-30,prenoms-belgique,Prénoms en Belgique : classement officiel Statbel (1995–2025),BE,space-sky,daily,operational,2026-12-30,,,1011,https://millhousedata.com/prenoms-belgique/
+2026-12-30,canada-baby-names,Canada Baby Names: Official Rankings & History (StatCan),CA,space-sky,daily,operational,2026-12-30,,,1421,https://millhousedata.com/canada-baby-names/
+2026-12-30,canada-car-recalls,Canada Car & Vehicle Recalls,CA,recalls-safety,hourly,operational,2026-12-30,,,559,https://millhousedata.com/canada-car-recalls/
+2026-12-30,canada-energy-bills,Canada Energy Bills by Province,CA,energy-fuel,daily,operational,2026-12-30,,,24,https://millhousedata.com/canada-energy-bills/
+2026-12-30,canada-recalls,Canada Food & Product Recalls,CA,recalls-safety,daily,operational,2026-12-30,,,197,https://millhousedata.com/canada-recalls/
+2026-12-30,canada-transit-alerts,Canada Transit & Subway Alerts,CA,flights-trains-strikes,hourly,operational,2026-12-30,106,106 active alerts across 5 Canadian cities,149,https://millhousedata.com/canada-transit-alerts/
+2026-12-30,canada-weather-alerts,Canada Weather Alerts & Air Quality,CA,weather-earthquakes,hourly,operational,2026-12-30,,,156,https://millhousedata.com/canada-weather-alerts/
+2026-12-30,greves-canada,Grèves & arrêts de travail au Canada,CA,flights-trains-strikes,daily,operational,2026-12-30,48,48 conflits en cours QC · 103 en 2026,59,https://millhousedata.com/greves-canada/
+2026-12-30,ontario-schools,Ontario Schools & EQAO,CA,schools-colleges,daily,operational,2026-12-30,,,4317,https://millhousedata.com/ontario-schools/
+2026-12-30,swiss-avalanches,Swiss Avalanches & Natural Hazards,CH,weather-earthquakes,hourly,operational,2026-12-30,,,18,https://millhousedata.com/swiss-avalanches/
+2026-12-30,vornamen-schweiz,Vornamen in der Schweiz: Rangliste & Kantone (BFS),CH,space-sky,daily,operational,2026-12-30,,,873,https://millhousedata.com/vornamen-schweiz/
+2026-12-30,doprava-praha,Výluky a mimořádnosti MHD Praha,CZ,flights-trains-strikes,hourly,operational,2026-12-30,4,mimořádnosti: 4 · výluky: 89,376,https://millhousedata.com/doprava-praha/
+2026-12-30,abfindungsrechner,Abfindungsrechner: Abfindung brutto und netto berechnen,DE,housing-money,daily,operational,2026-12-30,,,11,https://millhousedata.com/abfindungsrechner/
+2026-12-30,abo-finder,Abo-Finder: Abos und Preiserhöhungen im Kontoauszug finden,DE,housing-money,daily,operational,2026-12-30,,,8,https://millhousedata.com/abo-finder/
+2026-12-30,etiketten-decoder,"EU-Etiketten-Decoder: E-Nummern, INCI & Identitätskennzeichen",DE,recalls-safety,daily,operational,2026-12-30,,,9,https://millhousedata.com/etiketten-decoder/
+2026-12-30,hochwasser,Pegelstände & Hochwasser in Deutschland,DE,weather-earthquakes,hourly,operational,2026-12-30,,,128,https://millhousedata.com/hochwasser/
+2026-12-30,immobilien-rechner,Immobilien-Rechner Deutschland: Kaufnebenkosten & Mietpreisbremse,DE,housing-money,daily,operational,2026-12-30,,,9,https://millhousedata.com/immobilien-rechner/
+2026-12-30,ladesaeulen,Ladesäulen & Ladestationen in Deutschland,DE,energy-fuel,daily,operational,2026-12-30,,,2350,https://millhousedata.com/ladesaeulen/
+2026-12-30,luftqualitaet,Luftqualität in Deutschland aktuell (UBA-Messwerte),DE,weather-earthquakes,hourly,operational,2026-12-30,,,514,https://millhousedata.com/luftqualitaet/
+2026-12-30,strompreis-heute,Strompreis heute,DE,energy-fuel,hourly,operational,2026-12-30,,,14,https://millhousedata.com/strompreis-heute/
+2026-12-30,wetterwarnungen,Amtliche Wetterwarnungen Deutschland (DWD),DE,weather-earthquakes,hourly,operational,2026-12-30,,,28,https://millhousedata.com/wetterwarnungen/
+2026-12-30,xrechnung-viewer,"XRechnung & ZUGFeRD Viewer (100 % im Browser, ohne Upload)",DE,housing-money,daily,operational,2026-12-30,,,8,https://millhousedata.com/xrechnung-viewer/
+2026-12-30,avisos-meteo,Avisos AEMET hoy: alertas meteorológicas por provincia,ES,weather-earthquakes,hourly,operational,2026-12-30,,,95,https://millhousedata.com/avisos-meteo/
+2026-12-30,embalses,Embalses de España: reserva hídrica semanal,ES,weather-earthquakes,weekly,operational,2026-12-22,,,345,https://millhousedata.com/embalses/
+2026-12-30,nombres-espana,Nombres de recién nacidos en España: Ranking INE,ES,space-sky,daily,operational,2026-12-30,,,228,https://millhousedata.com/nombres-espana/
+2026-12-30,precio-aceite,Precio del aceite de oliva en origen,ES,housing-money,weekly,operational,2026-12-14,,,23,https://millhousedata.com/precio-aceite/
+2026-12-30,trafico-espana,Tráfico en España: incidencias y carreteras cortadas,ES,flights-trains-strikes,hourly,operational,2026-12-30,,,287,https://millhousedata.com/trafico-espana/
+2026-12-30,trenes-espana,Trenes en España: incidencias y huelgas,ES,flights-trains-strikes,hourly,operational,2026-12-30,69,69 avisos · 9 trenes suprimidos,83,https://millhousedata.com/trenes-espana/
+2026-12-30,finland-baby-names,Finland First Names: Official DVV Population Registry,FI,space-sky,daily,operational,2026-12-30,,,1079,https://millhousedata.com/finland-baby-names/
+2026-12-30,finland-trains,Finland Trains & Roads,FI,flights-trains-strikes,hourly,operational,2026-12-30,,,35,https://millhousedata.com/finland-trains/
+2026-12-30,helsinki-transit,Helsinki Transit Alerts (HSL),FI,flights-trains-strikes,hourly,operational,2026-12-30,,,228,https://millhousedata.com/helsinki-transit/
+2026-12-30,alertes-cyber,Alertes et avis de cybersécurité (CERT-FR),FR,recalls-safety,hourly,operational,2026-12-30,,,118,https://millhousedata.com/alertes-cyber/
+2026-12-30,bornes,Bornes de recharge en France,FR,energy-fuel,hourly,operational,2026-12-30,,,345,https://millhousedata.com/bornes/
+2026-12-30,calculateurs-travail,"Calculateurs travail France : rupture, préavis et grille indiciaire",FR,housing-money,daily,operational,2026-12-30,,,8,https://millhousedata.com/calculateurs-travail/
+2026-12-30,carburants,Prix des carburants en France,FR,energy-fuel,hourly,delayed,2026-12-27,,"SP95-E10 1,900 € · Gazole 1,939 €/L",15565,https://millhousedata.com/carburants/
+2026-12-30,chasse-abonnements,Chasse aux abonnements : prélèvements et hausses de prix,FR,housing-money,daily,operational,2026-12-30,,,8,https://millhousedata.com/chasse-abonnements/
+2026-12-30,controle-technique,Prix du contrôle technique en France,FR,recalls-safety,daily,operational,2026-12-30,,,1368,https://millhousedata.com/controle-technique/
+2026-12-30,decodeur-etiquettes,"Décodeur étiquettes UE : additifs E, INCI et estampille CE",FR,recalls-safety,daily,operational,2026-12-30,,,9,https://millhousedata.com/decodeur-etiquettes/
+2026-12-30,eau,Qualité de l'eau du robinet en France,FR,weather-earthquakes,daily,operational,2026-12-30,,,1914,https://millhousedata.com/eau/
+2026-12-30,factur-x-viewer,Lecteur Factur-X & Validateur SEPA (100 % dans le navigateur),FR,housing-money,daily,operational,2026-12-30,,,8,https://millhousedata.com/factur-x-viewer/
+2026-12-30,fibre-mobile,"Fibre, 4G/5G et pannes réseau mobile en France",FR,housing-money,daily,operational,2026-12-30,,,2370,https://millhousedata.com/fibre-mobile/
+2026-12-30,hygiene-alimentaire,Hygiène Alimentaire France,FR,recalls-safety,daily,operational,2026-12-28,,,364,https://millhousedata.com/hygiene-alimentaire/
+2026-12-30,loyers,Loyers moyens en France par commune,FR,housing-money,daily,operational,2026-12-30,,,5094,https://millhousedata.com/loyers/
+2026-12-30,lycees-colleges,Lycées et collèges en France,FR,schools-colleges,daily,operational,2026-12-28,,,10762,https://millhousedata.com/lycees-colleges/
+2026-12-30,prenoms,Prénoms en France : classement et popularité depuis 1900,FR,space-sky,daily,operational,2026-12-28,,,2335,https://millhousedata.com/prenoms/
+2026-12-30,rappels,Rappels de produits (RappelConso),FR,recalls-safety,hourly,operational,2026-12-30,,,3326,https://millhousedata.com/rappels/
+2026-12-30,risques-naturels,Risques naturels par commune en France,FR,weather-earthquakes,daily,operational,2026-12-30,,,2362,https://millhousedata.com/risques-naturels/
+2026-12-30,tarifs-energie,Tarifs électricité et gaz en France,FR,energy-fuel,hourly,operational,2027-01-01,,,16,https://millhousedata.com/tarifs-energie/
+2026-12-30,trafic,Info trafic & perturbations SNCF,FR,flights-trains-strikes,hourly,operational,2026-12-30,,,1171,https://millhousedata.com/trafic/
+2026-12-30,trafic-routes,Info trafic routier : routes nationales et autoroutes en direct,FR,flights-trains-strikes,hourly,operational,2026-12-30,,,104,https://millhousedata.com/trafic-routes/
+2026-12-30,transports-urbains,Perturbations & grèves transports urbains,FR,flights-trains-strikes,hourly,operational,2026-12-30,303,303 alertes actives · 45 réseaux,134,https://millhousedata.com/transports-urbains/
+2026-12-30,vigilance,Vigilance Météo-France & qualité de l'air,FR,weather-earthquakes,hourly,operational,2026-12-30,,,104,https://millhousedata.com/vigilance/
+2026-12-30,villes-france,"Comparateur villes France : loyers, fibre, eau, risques et coût de la vie",FR,housing-money,daily,operational,2026-12-30,,482 villes · 101 dép. · 9 sources,377,https://millhousedata.com/villes-france/
+2026-12-30,compare-uk-areas,"Compare UK Areas: House Prices, Mortgages, GCSE Schools & Hygiene",GB,housing-money,daily,operational,2026-12-30,,390 UK areas · 13 regions,452,https://millhousedata.com/compare-uk-areas/
+2026-12-30,food-alerts,UK Food Recalls & Alerts,GB,recalls-safety,daily,operational,2026-12-30,,,290,https://millhousedata.com/food-alerts/
+2026-12-30,food-hygiene,UK Food Hygiene Ratings,GB,recalls-safety,daily,operational,2026-12-30,,,385,https://millhousedata.com/food-hygiene/
+2026-12-30,london-tube,London Tube Status,GB,flights-trains-strikes,hourly,operational,2026-12-30,4,15/19 lines Good Service · 4 alerts,299,https://millhousedata.com/london-tube/
+2026-12-30,uk-baby-names,UK Baby Names: Official Rankings for England & Wales,GB,space-sky,daily,operational,2026-12-30,,,1701,https://millhousedata.com/uk-baby-names/
+2026-12-30,uk-crime,UK Crime Statistics by Police Force & Neighbourhood,GB,housing-money,hourly,operational,2026-10-01,,,4164,https://millhousedata.com/uk-crime/
+2026-12-30,uk-energy-bills,UK Energy Bills & Price Cap,GB,energy-fuel,hourly,operational,2026-12-30,,,25,https://millhousedata.com/uk-energy-bills/
+2026-12-30,uk-floods,England Flood Warnings & River Levels,GB,weather-earthquakes,hourly,operational,2026-12-30,,,102,https://millhousedata.com/uk-floods/
+2026-12-30,uk-grid,Great Britain Electricity Grid & Carbon Intensity,GB,energy-fuel,hourly,operational,2026-12-30,,49 gCO₂/kWh (low) · Wind 67%,27,https://millhousedata.com/uk-grid/
+2026-12-30,uk-house-prices,UK House Prices by Area: Average Price & Trends,GB,housing-money,daily,operational,2026-12-30,,,410,https://millhousedata.com/uk-house-prices/
+2026-12-30,uk-mot-pass-rates,UK MOT Pass Rates & Car Reliability,GB,recalls-safety,daily,operational,2026-12-30,,"36,431 models · 3600 makes · 32,761,389 MOT tests",1669,https://millhousedata.com/uk-mot-pass-rates/
+2026-12-30,uk-power-cuts,UK Power Cuts: Live SSEN Outages Today,GB,energy-fuel,hourly,operational,2026-12-30,,,116,https://millhousedata.com/uk-power-cuts/
+2026-12-30,uk-product-recalls,UK Product Safety Alerts & Recalls,GB,recalls-safety,daily,operational,2026-12-30,,,315,https://millhousedata.com/uk-product-recalls/
+2026-12-30,uk-schools,England Schools: Ofsted & Exam Results,GB,schools-colleges,daily,operational,2026-12-30,,,5263,https://millhousedata.com/uk-schools/
+2026-12-30,uk-sewage,England Sewage Spills,GB,weather-earthquakes,hourly,operational,2026-12-30,,,425,https://millhousedata.com/uk-sewage/
+2026-12-30,uk-strikes,UK Strike Statistics & Labour Disputes Tracker (ONS),GB,flights-trains-strikes,daily,operational,2026-12-30,,,36,https://millhousedata.com/uk-strikes/
+2026-12-30,hong-kong-transit-alerts,Hong Kong Transit Alerts & MTR Live Status,HK,flights-trains-strikes,hourly,operational,2026-12-30,,,30,https://millhousedata.com/hong-kong-transit-alerts/
+2026-12-30,hong-kong-typhoon,Hong Kong Typhoon Signal & Rainstorm Warning,HK,weather-earthquakes,hourly,operational,2026-12-30,,,11,https://millhousedata.com/hong-kong-typhoon/
+2026-12-30,ireland-baby-names,Ireland Baby Names: Official CSO Rankings & History,IE,space-sky,daily,operational,2026-12-30,,,873,https://millhousedata.com/ireland-baby-names/
+2026-12-30,ireland-weather-warnings,Ireland Weather Warnings,IE,weather-earthquakes,hourly,operational,2026-12-30,,,40,https://millhousedata.com/ireland-weather-warnings/
+2026-12-30,bolletta,Offerte luce e gas oggi,IT,energy-fuel,hourly,operational,2026-12-30,,9.224 offerte attive · PUN & PSV,589,https://bollettaoggi.it/
+2026-12-30,calcolo-lavoro,"Calcolo lavoro Italia: TFR, preavviso e tabelle CCNL",IT,housing-money,daily,operational,2026-12-30,,,8,https://millhousedata.com/calcolo-lavoro/
+2026-12-30,carburanti,Prezzi carburanti Italia,IT,energy-fuel,hourly,operational,2026-12-28,,"Benzina 1,866 € · Gasolio 2,123 €/L",5602,https://pienooggi.it/
+2026-12-30,citta-italia,"Confronta città e province italiane: costi auto, energia, scuole e aria",IT,housing-money,daily,operational,2026-12-30,,107 province · 20 regioni · 45 sfide,188,https://millhousedata.com/citta-italia/
+2026-12-30,colonnine,Colonnine di ricarica in Italia,IT,energy-fuel,hourly,operational,2026-12-30,,,1596,https://colonnineoggi.it/
+2026-12-30,decodifica-etichette,"Decodifica etichette UE: additivi E, INCI cosmetici e bollo CE",IT,recalls-safety,daily,operational,2026-12-30,,,9,https://millhousedata.com/decodifica-etichette/
+2026-12-30,dolomiten-ski,Dolomiten & Südtirol Skigebiete,IT,weather-earthquakes,daily,operational,2026-12-30,,,45,https://millhousedata.com/dolomiten-ski/
+2026-12-30,dolomites-ski,Dolomites & South Tyrol Ski Status,IT,weather-earthquakes,daily,operational,2026-12-30,,,45,https://millhousedata.com/dolomites-ski/
+2026-12-30,elezioni,Elezioni e referendum in Italia,IT,space-sky,daily,operational,2026-12-30,,,3911,https://millhousedata.com/elezioni/
+2026-12-30,eventi,"Eventi, mostre e concerti",IT,space-sky,daily,operational,2026-12-30,,,171,https://millhousedata.com/eventi/
+2026-12-30,fatturapa-viewer,Visualizzatore FatturaPA (.xml / .p7m) e SEPA — 100% nel browser,IT,housing-money,daily,operational,2026-12-30,,,8,https://millhousedata.com/fatturapa-viewer/
+2026-12-30,greve-italie,Grève en Italie,IT,flights-trains-strikes,hourly,operational,2026-12-30,,,89,https://millhousedata.com/greve-italie/
+2026-12-30,huelga-italia,Huelga en Italia,IT,flights-trains-strikes,hourly,operational,2026-12-30,,,89,https://millhousedata.com/huelga-italia/
+2026-12-30,italy-strikes,Italy Transport Strikes,IT,flights-trains-strikes,hourly,operational,2026-12-30,,,102,https://millhousedata.com/italy-strikes/
+2026-12-30,mercati,Mercati settimanali in Lombardia,IT,space-sky,daily,operational,2026-12-30,,,1028,https://millhousedata.com/mercati/
+2026-12-30,piste-sci,Piste da sci e neve Dolomiti e Alto Adige,IT,weather-earthquakes,daily,operational,2026-12-30,,,45,https://millhousedata.com/piste-sci/
+2026-12-30,respiro,"Qualità dell'aria, allerta meteo e terremoti oggi",IT,weather-earthquakes,hourly,operational,2026-12-28,,,1116,https://respirooggi.it/
+2026-12-30,richiami,Richiami alimentari e prodotti ritirati oggi,IT,recalls-safety,hourly,operational,2026-12-30,569,569 allerte attive ultimi 30 gg,1214,https://richiamioggi.it/
+2026-12-30,sagre-fiere,Sagre e fiere in Italia,IT,space-sky,daily,operational,2026-12-30,,,178,https://millhousedata.com/sagre-fiere/
+2026-12-30,scioperi,Calendario scioperi trasporti,IT,flights-trains-strikes,hourly,operational,2026-12-30,12,12 scioperi prossimi 15 gg · MIT,262,https://calendarioscioperi.it/
+2026-12-30,scuole,"Scuole in Italia: anagrafica, indirizzi e tempo pieno",IT,schools-colleges,daily,operational,2026-12-30,,,1555,https://millhousedata.com/scuole/
+2026-12-30,streik-italien,Streik in Italien,IT,flights-trains-strikes,hourly,operational,2026-12-30,,,89,https://millhousedata.com/streik-italien/
+2026-12-30,tassi-mutui,"Tassi BCE, €STR e tassi dei mutui in Italia",IT,housing-money,daily,operational,2026-12-30,,,45,https://millhousedata.com/tassi-mutui/
+2026-12-30,japan-quakes,"Japan Earthquakes, Tsunami, Typhoons & Volcanoes (JMA)",JP,weather-earthquakes,hourly,operational,2026-12-30,,,56,https://millhousedata.com/japan-quakes/
+2026-12-30,gasolina-mexico,Precio de la gasolina en México hoy,MX,energy-fuel,daily,operational,2026-12-29,,,569,https://millhousedata.com/gasolina-mexico/
+2026-12-30,energiekosten-nederland,Energiekosten Nederland,NL,energy-fuel,daily,operational,2026-12-30,,,17,https://millhousedata.com/energiekosten-nederland/
+2026-12-30,ov-storingen,OV-storingen & treinen in Nederland,NL,flights-trains-strikes,hourly,operational,2026-12-30,596,596 meldingen · 0 uitgevallen treinen,105,https://millhousedata.com/ov-storingen/
+2026-12-30,navn-norge,Navn i Norge: Offisiell navnestatistikk (SSB 1880–2025),NO,space-sky,daily,operational,2026-12-30,,,822,https://millhousedata.com/navn-norge/
+2026-12-30,norway-weather-alerts,Norway Weather & Marine Alerts,NO,weather-earthquakes,hourly,operational,2026-12-30,,,145,https://millhousedata.com/norway-weather-alerts/
+2026-12-30,strompris-norge,Strømpris Norge,NO,energy-fuel,daily,operational,2026-12-30,,,25,https://millhousedata.com/strompris-norge/
+2026-12-30,trafikk,Trafikkmeldinger og avvik i Norge,NO,flights-trains-strikes,hourly,operational,2026-12-30,,,116,https://millhousedata.com/trafikk/
+2026-12-30,nz-volcanoes-quakes,NZ Earthquakes & Volcanoes (GeoNet),NZ,weather-earthquakes,hourly,operational,2026-12-30,,,29,https://millhousedata.com/nz-volcanoes-quakes/
+2026-12-30,imiona-polska,Imiona nadawane dzieciom w Polsce (Rejestr PESEL),PL,space-sky,daily,operational,2026-12-30,,,341,https://millhousedata.com/imiona-polska/
+2026-12-30,komunikacja-polska,Komunikacja miejska w Polsce: utrudnienia i opóźnienia,PL,flights-trains-strikes,hourly,operational,2026-12-30,,,38,https://millhousedata.com/komunikacja-polska/
+2026-12-30,polska-powietrze,Jakość powietrza w Polsce i ostrzeżenia IMGW,PL,weather-earthquakes,hourly,operational,2026-12-30,,,319,https://millhousedata.com/polska-powietrze/
+2026-12-30,transportes-lisboa,Alertas de Transportes — Área Metropolitana de Lisboa,PT,flights-trains-strikes,hourly,operational,2026-12-30,,,33,https://millhousedata.com/transportes-lisboa/
+2026-12-30,elpris-sverige,Elpris Sverige,SE,energy-fuel,daily,operational,2026-12-30,,,19,https://millhousedata.com/elpris-sverige/
+2026-12-30,namn-sverige,Namn på nyfödda i Sverige: Skatteverkets statistik,SE,space-sky,daily,operational,2026-12-30,,,317,https://millhousedata.com/namn-sverige/
+2026-12-30,stockholm-trafik,Trafikstörningar Stockholm (SL),SE,flights-trains-strikes,hourly,operational,2026-12-30,,,50,https://millhousedata.com/stockholm-trafik/
+2026-12-30,singapore-haze-dengue,"Singapore Haze & Dengue Today: PSI, PM2.5 and Dengue Clusters",SG,weather-earthquakes,hourly,operational,2026-12-30,,,13,https://millhousedata.com/singapore-haze-dengue/
+2026-12-30,slovenia-baby-names,Slovenia Baby Names: Official SURS Rankings (1992–2025),SI,space-sky,daily,operational,2026-12-30,,,394,https://millhousedata.com/slovenia-baby-names/
+2026-12-30,border-wait-times,US Border Wait Times,US,flights-trains-strikes,hourly,operational,2026-12-30,,,63,https://millhousedata.com/border-wait-times/
+2026-12-30,california-roads,California Roads & Passes,US,flights-trains-strikes,hourly,operational,2026-12-30,,,42,https://millhousedata.com/california-roads/
+2026-12-30,nyc-subway-alerts,NYC Subway & Transit Service Alerts,US,flights-trains-strikes,hourly,operational,2026-12-30,107,107 active alerts · 30 elevator/esc. outages,65,https://millhousedata.com/nyc-subway-alerts/
+2026-12-30,recalls,US Car & Vehicle Recalls,US,recalls-safety,hourly,operational,2026-12-29,,,6751,https://millhousedata.com/recalls/
+2026-12-30,seattle-transit-alerts,Seattle & King County Transit Alerts,US,flights-trains-strikes,hourly,operational,2026-12-30,,,81,https://millhousedata.com/seattle-transit-alerts/
+2026-12-30,us-airports,US Airport & Flight Delays Today,US,flights-trains-strikes,hourly,operational,2026-12-30,7,"7 active FAA events (LAS, SFO)",50,https://millhousedata.com/us-airports/
+2026-12-30,us-bank-complaints,US Bank & Credit Card Complaints by Company (CFPB Data),US,housing-money,daily,operational,2026-12-29,,,556,https://millhousedata.com/us-bank-complaints/
+2026-12-30,us-banks,US Banks & FDIC Failed Bank List,US,housing-money,daily,operational,2026-12-30,,,3033,https://millhousedata.com/us-banks/
+2026-12-30,us-colleges,US Colleges & Universities,US,schools-colleges,daily,operational,2026-12-30,,,2468,https://millhousedata.com/us-colleges/
+2026-12-30,us-cost-of-living,US Cost of Living & Salary Purchasing Power,US,housing-money,daily,operational,2026-12-30,,393 metros · 50 corridors · 2026 taxes,510,https://millhousedata.com/us-cost-of-living/
+2026-12-30,us-drought,US Drought Monitor & Reservoir Levels,US,weather-earthquakes,daily,operational,2026-12-30,,,180,https://millhousedata.com/us-drought/
+2026-12-30,us-energy-bills,US Electric & Gas Bills by State & Utility,US,energy-fuel,daily,operational,2026-12-30,,,1129,https://millhousedata.com/us-energy-bills/
+2026-12-30,us-food-recalls,U.S. Food Recalls Today,US,recalls-safety,daily,operational,2026-12-30,,,156,https://millhousedata.com/us-food-recalls/
+2026-12-30,us-house-prices,US House Prices by State & Metro Area,US,housing-money,daily,operational,2026-12-30,,,470,https://millhousedata.com/us-house-prices/
+2026-12-30,us-metro-transit-alerts,US Metro & Bus Transit Alerts,US,flights-trains-strikes,hourly,operational,2026-12-30,,,54,https://millhousedata.com/us-metro-transit-alerts/
+2026-12-30,us-product-recalls,U.S. Product Recalls (CPSC),US,recalls-safety,daily,operational,2026-12-30,,,213,https://millhousedata.com/us-product-recalls/
+2026-12-30,us-rent-prices,"US Fair Market Rents by State, County & ZIP Code (HUD)",US,housing-money,daily,operational,2026-12-29,,,2687,https://millhousedata.com/us-rent-prices/
+2026-12-30,us-restaurant-inspections,"Restaurant Health Inspections: NYC, Chicago & Seattle",US,recalls-safety,daily,operational,2026-12-30,,,371,https://millhousedata.com/us-restaurant-inspections/
+2026-12-30,us-rivers,US River Levels & Flood Stages,US,weather-earthquakes,hourly,operational,2026-12-30,,,137,https://millhousedata.com/us-rivers/
+2026-12-30,us-salaries,"US Salaries & Wages by Job, State & City",US,schools-colleges,daily,operational,2026-12-30,,830 jobs · 51 states · 393 metros,1309,https://millhousedata.com/us-salaries/
+2026-12-30,us-snowpack,US Snowpack & New Snow: SNOTEL Snow Depth Today,US,weather-earthquakes,daily,delayed,2026-12-21,,,1060,https://millhousedata.com/us-snowpack/
+2026-12-30,us-strikes,US Strikes & Union Contract Expirations,US,flights-trains-strikes,daily,operational,2026-12-30,1,"1 active strikes · 2,881 F-7 notices",98,https://millhousedata.com/us-strikes/
+2026-12-30,us-tides,"US Tide Times, Water Temperatures & Buoys",US,weather-earthquakes,hourly,operational,2026-12-30,,,492,https://millhousedata.com/us-tides/
+2026-12-30,us-transit-alerts,US Metro & Rail Transit Alerts,US,flights-trains-strikes,hourly,operational,2026-12-30,265,265 live alerts across 5 US metros,87,https://millhousedata.com/us-transit-alerts/
+2026-12-30,us-uv-index,US UV Index Forecast Today,US,weather-earthquakes,daily,operational,2026-12-30,,,285,https://millhousedata.com/us-uv-index/
+2026-12-30,us-weather-alerts,US Weather Alerts Today,US,weather-earthquakes,hourly,operational,2026-12-30,,,64,https://millhousedata.com/us-weather-alerts/
+2026-12-30,us-wildfires,US Wildfires Tracker,US,weather-earthquakes,hourly,operational,2026-12-30,,,115,https://millhousedata.com/us-wildfires/
+2026-12-30,volcanoes,US Volcanoes Alert Tracker,US,weather-earthquakes,hourly,operational,2026-12-30,,,80,https://millhousedata.com/volcanoes/
+2026-12-30,washington-travel,"Washington Mountain Passes, Road Alerts & Ferries",US,flights-trains-strikes,hourly,operational,2026-12-30,,,65,https://millhousedata.com/washington-travel/
+2026-12-30,asteroids,Asteroids & Fireballs,XX,space-sky,daily,operational,2026-12-30,,,48,https://millhousedata.com/asteroids/
+2026-12-30,aurora,Aurora & Northern Lights Forecast,XX,space-sky,hourly,operational,2026-12-30,,Kp 3.33 · Scale G0 · NOAA SWPC,25,https://millhousedata.com/aurora/
+2026-12-30,cruise-sanitation,Cruise Ship Sanitation Scores & Outbreaks,XX,recalls-safety,daily,operational,2026-12-30,,,30,https://millhousedata.com/cruise-sanitation/
+2026-12-30,cyber-alerts,Actively Exploited Vulnerabilities (CISA KEV),XX,recalls-safety,daily,operational,2026-12-30,,,173,https://millhousedata.com/cyber-alerts/
+2026-12-30,earthquakes,Earthquakes Worldwide,XX,weather-earthquakes,hourly,operational,2026-12-30,12,12 quakes M4.5+ (24h) · Max M5.3,490,https://millhousedata.com/earthquakes/
+2026-12-30,eu-label-decoder,"EU Label Decoder: E-Numbers, INCI & Oval CE Mark",XX,recalls-safety,daily,operational,2026-12-30,,,9,https://millhousedata.com/eu-label-decoder/
+2026-12-30,file-tools,Local Browser File Tools: GPX/FIT Inspector & EXIF Metadata Cleaner,XX,recalls-safety,daily,operational,2026-12-30,,,8,https://millhousedata.com/file-tools/
+2026-12-30,hurricanes-tsunamis,Hurricane & Tsunami Tracker,XX,weather-earthquakes,hourly,operational,2026-12-30,,,11,https://millhousedata.com/hurricanes-tsunamis/
+2026-12-30,rocket-launches,Rocket Launches Today & Schedule,XX,space-sky,hourly,operational,2026-12-30,,Next: Falcon 9 Block 5 · 02 Jan 17:38 UTC,85,https://millhousedata.com/rocket-launches/
+2026-12-30,sky-calendar,Sky Calendar,XX,space-sky,daily,operational,2026-12-30,,,46,https://millhousedata.com/sky-calendar/
+2026-12-30,subscription-finder,Subscription Finder: Recurring Charges and Price Rises,XX,housing-money,daily,operational,2026-12-30,,,8,https://millhousedata.com/subscription-finder/
+2026-12-30,travel-advisories,Global Travel Advisories,XX,flights-trains-strikes,daily,operational,2026-12-30,,,254,https://millhousedata.com/travel-advisories/
