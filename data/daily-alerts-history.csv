@@ -446,3 +446,31 @@ snapshot_date_utc,slug,country,hub,source_status,last_good_date,alert_count,late
 2027-01-01,us-transit-alerts,US,flights-trains-strikes,operational,2027-01-01,229,229 live alerts across 5 US metros,https://millhousedata.com/us-transit-alerts/
 2027-01-01,villes-france,FR,housing-money,operational,2027-01-01,,482 villes · 101 dép. · 9 sources,https://millhousedata.com/villes-france/
 2027-01-01,wien-verkehr,AT,flights-trains-strikes,operational,2027-01-01,84,84 aktive Meldungen · 5 Aufzüge,https://millhousedata.com/wien-verkehr/
+2027-01-02,aurora,XX,space-sky,operational,2027-01-02,,Kp 2.00 · Scale G0 · NOAA SWPC,https://millhousedata.com/aurora/
+2027-01-02,australia-transit-alerts,AU,flights-trains-strikes,operational,2027-01-02,84,84 active alerts · QLD & Adelaide,https://millhousedata.com/australia-transit-alerts/
+2027-01-02,bolletta,IT,energy-fuel,operational,2027-01-01,,6.815 offerte attive · PUN & PSV,https://bollettaoggi.it/
+2027-01-02,canada-transit-alerts,CA,flights-trains-strikes,operational,2027-01-02,80,80 active alerts across 5 Canadian cities,https://millhousedata.com/canada-transit-alerts/
+2027-01-02,carburanti,IT,energy-fuel,delayed,2026-12-30,,"Benzina 1,865 € · Gasolio 2,120 €/L",https://pienooggi.it/
+2027-01-02,carburants,FR,energy-fuel,operational,2027-01-01,,"SP95-E10 1,900 € · Gazole 1,930 €/L",https://millhousedata.com/carburants/
+2027-01-02,citta-italia,IT,housing-money,operational,2027-01-01,,107 province · 20 regioni · 45 sfide,https://millhousedata.com/citta-italia/
+2027-01-02,compare-uk-areas,GB,housing-money,operational,2027-01-01,,390 UK areas · 13 regions,https://millhousedata.com/compare-uk-areas/
+2027-01-02,doprava-praha,CZ,flights-trains-strikes,operational,2027-01-02,10,mimořádnosti: 10 · výluky: 86,https://millhousedata.com/doprava-praha/
+2027-01-02,earthquakes,XX,weather-earthquakes,operational,2027-01-02,14,14 quakes M4.5+ (24h) · Max M5.4,https://millhousedata.com/earthquakes/
+2027-01-02,greves-canada,CA,flights-trains-strikes,operational,2027-01-01,48,48 conflits en cours QC · 103 en 2027,https://millhousedata.com/greves-canada/
+2027-01-02,london-tube,GB,flights-trains-strikes,operational,2027-01-02,5,14/19 lines Good Service · 5 alerts,https://millhousedata.com/london-tube/
+2027-01-02,nyc-subway-alerts,US,flights-trains-strikes,operational,2027-01-02,94,94 active alerts · 27 elevator/esc. outages,https://millhousedata.com/nyc-subway-alerts/
+2027-01-02,ov-storingen,NL,flights-trains-strikes,operational,2027-01-02,534,534 meldingen · 0 uitgevallen treinen,https://millhousedata.com/ov-storingen/
+2027-01-02,richiami,IT,recalls-safety,operational,2027-01-01,539,539 allerte attive ultimi 30 gg,https://richiamioggi.it/
+2027-01-02,rocket-launches,XX,space-sky,operational,2027-01-02,,Next: Falcon 9 Block 5 · 07 Jan 23:59 UTC,https://millhousedata.com/rocket-launches/
+2027-01-02,scioperi,IT,flights-trains-strikes,operational,2027-01-02,24,24 scioperi prossimi 15 gg · MIT,https://calendarioscioperi.it/
+2027-01-02,transports-urbains,FR,flights-trains-strikes,operational,2027-01-02,274,274 alertes actives · 45 réseaux,https://millhousedata.com/transports-urbains/
+2027-01-02,trenes-espana,ES,flights-trains-strikes,operational,2027-01-02,67,67 avisos · 17 trenes suprimidos,https://millhousedata.com/trenes-espana/
+2027-01-02,uk-grid,GB,energy-fuel,operational,2027-01-02,,86 gCO₂/kWh (moderate) · Wind 43%,https://millhousedata.com/uk-grid/
+2027-01-02,uk-mot-pass-rates,GB,recalls-safety,operational,2027-01-02,,"36,431 models · 3600 makes · 32,761,389 MOT tests",https://millhousedata.com/uk-mot-pass-rates/
+2027-01-02,us-airports,US,flights-trains-strikes,operational,2027-01-02,6,"6 active FAA events (LAS, SAN)",https://millhousedata.com/us-airports/
+2027-01-02,us-cost-of-living,US,housing-money,operational,2027-01-01,,393 metros · 50 corridors · 2026 taxes,https://millhousedata.com/us-cost-of-living/
+2027-01-02,us-salaries,US,schools-colleges,operational,2027-01-02,,830 jobs · 51 states · 393 metros,https://millhousedata.com/us-salaries/
+2027-01-02,us-strikes,US,flights-trains-strikes,operational,2027-01-01,1,"1 active strikes · 2,881 F-7 notices",https://millhousedata.com/us-strikes/
+2027-01-02,us-transit-alerts,US,flights-trains-strikes,operational,2027-01-02,224,224 live alerts across 5 US metros,https://millhousedata.com/us-transit-alerts/
+2027-01-02,villes-france,FR,housing-money,operational,2027-01-01,,482 villes · 101 dép. · 9 sources,https://millhousedata.com/villes-france/
+2027-01-02,wien-verkehr,AT,flights-trains-strikes,operational,2027-01-02,83,83 aktive Meldungen · 5 Aufzüge,https://millhousedata.com/wien-verkehr/
